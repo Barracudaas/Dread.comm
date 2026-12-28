@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DREAD: Night Route</title>
+<meta name="claude:search" content="The website for DREAD: Night Route, a first-person horror delivery game. It introduces the game's four shifts and controls and links to play it. A rainy night page with a lit front door.">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--night:#101a2b;--ink:#e9e4d8;--porch:#ffc45c;--door:#7c2a26;--dim:#9aa6bb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}body{margin:0;background:var(--night);color:var(--ink);font:18px/1.65 'Source Serif 4',Georgia,serif}
+main{max-width:920px;margin:auto;padding:32px 22px 60px}
+h1,h2,.play{font-family:'Big Shoulders Display',Impact,sans-serif}
+h1{font-size:clamp(84px,19vw,190px);line-height:.85;margin:0;letter-spacing:.01em}h2{font-size:40px;margin:64px 0 8px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:end;min-height:70vh}
+.play{display:inline-block;background:var(--porch);color:var(--night);padding:12px 34px;font-size:30px;font-weight:900;text-decoration:none}
+.play:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.porch{justify-self:center;text-align:center;background:radial-gradient(circle at 50% 8%,#ffc45c55,transparent 62%);padding:22px 30px 0;width:100%;max-width:280px}
+.door{background:var(--door);height:340px;border:8px solid #05080f;border-bottom:0;position:relative;display:grid;place-items:center}
+.door b{font:900 44px 'Big Shoulders Display',Impact,sans-serif;align-self:start;margin-top:26px}
+button{position:absolute;right:14px;top:52%;width:54px;height:54px;border-radius:50%;background:var(--porch);border:6px solid #3a2a14;cursor:pointer}
+#say{min-height:3.4em;color:var(--porch);font-size:16px}
+table{width:100%;border-collapse:collapse}td{padding:14px 8px;border-top:1px solid #ffffff2b;vertical-align:top}td:first-child{font:700 26px 'Big Shoulders Display',Impact,sans-serif;width:34%}
+.dim{color:var(--dim)}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+</style></head><body><main>
+<section class="hero"><div><h1>DREAD<br>NIGHT ROUTE</h1><p>Six parcels, six front doors, one rainy night. A first-person horror game where the residents have been expecting you.</p><a class="play" href="game.html" target="_blank" rel="noopener">Play the game</a></div>
+<div class="porch"><div class="door"><b>014</b><button id="bell" aria-label="Ring the doorbell"></button></div><p id="say" aria-live="polite">Ring the bell.</p></div></section>
+<h2>Four shifts</h2><table>
+<tr><td>1. The Route</td><td>Deliver all six. Watch the road.</td></tr>
+<tr><td>2. It Follows</td><td>Something moves when you aren’t looking.</td></tr>
+<tr><td>3. Blackout</td><td>The power fails and more hands reach out of doors.</td></tr>
+<tr><td>4. Last Delivery</td><td>No guide arrow. No slowing down.</td></tr></table>
+<h2>Bring friends</h2><p>Up to four players can share a lobby code. Pick your outfit, mask, backpack and scarf before you head out.</p>
+<h2>Controls</h2><p>On a computer: WASD to move, Shift to run, E to knock, mouse to look. On a phone: use the move pad, drag to look and tap E.</p>
+<p class="dim">Contains jump scares and horror themes.</p>
+</main><script>
+const lines=['No answer. A curtain moves.','“You’re late,” someone whispers.','The knob starts to turn.'];let n=0;
+document.getElementById('bell').onclick=()=>{document.getElementById('say').textContent=lines[n++%3]};
+</script></body></html>
